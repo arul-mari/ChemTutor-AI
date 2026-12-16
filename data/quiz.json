@@ -1,0 +1,128 @@
+
+{
+  "chapters": [
+    {
+      "chapter_number": 7,
+      "chapter_title": "Particulate Nature of Matter",
+      "questions": [
+        {
+          "question": "What is matter made up of?",
+          "options": ["Only energy", "Tiny particles", "Only water", "Only gases"],
+          "answer": "Tiny particles",
+          "explanation": "Matter is made up of very tiny particles.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which state of matter has a fixed shape and fixed volume?",
+          "options": ["Liquid", "Gas", "Solid", "Vapour"],
+          "answer": "Solid",
+          "explanation": "Solids have a definite shape and definite volume.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What happens to particles when a substance is heated?",
+          "options": ["They stop moving", "They move faster", "They disappear", "They become smaller"],
+          "answer": "They move faster",
+          "explanation": "Heating increases the kinetic energy of particles.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Which state of matter has no fixed shape or fixed volume?",
+          "options": ["Solid", "Liquid", "Gas", "Ice"],
+          "answer": "Gas",
+          "explanation": "Gas particles move freely and occupy the available space.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is diffusion?",
+          "options": ["Mixing of particles", "Freezing of water", "Breaking of solids", "Melting of metals"],
+          "answer": "Mixing of particles",
+          "explanation": "Diffusion is the spreading and mixing of particles.",
+          "difficulty": "Hard"
+        }
+      ]
+    },
+    {
+      "chapter_number": 8,
+      "chapter_title": "Nature of Matter: Elements, Compounds, and Mixtures",
+      "questions": [
+        {
+          "question": "Which of the following is an element?",
+          "options": ["Water", "Oxygen", "Salt", "Sugar"],
+          "answer": "Oxygen",
+          "explanation": "Oxygen is an element made up of one type of atom.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is a compound?",
+          "options": ["A single atom", "Two or more elements chemically combined", "A physical mixture", "Only a liquid"],
+          "answer": "Two or more elements chemically combined",
+          "explanation": "A compound contains elements chemically combined in a fixed proportion.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Which of these is a mixture?",
+          "options": ["Pure oxygen", "Gold", "Air", "Pure water"],
+          "answer": "Air",
+          "explanation": "Air is a mixture of different gases.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is the chemical formula of water?",
+          "options": ["CO2", "O2", "H2O", "NaCl"],
+          "answer": "H2O",
+          "explanation": "Water contains two hydrogen atoms and one oxygen atom.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which method is commonly used to separate sand from water?",
+          "options": ["Filtration", "Magnetism", "Melting", "Freezing"],
+          "answer": "Filtration",
+          "explanation": "Filtration separates an insoluble solid from a liquid.",
+          "difficulty": "Hard"
+        }
+      ]
+    },
+    {
+      "chapter_number": 9,
+      "chapter_title": "The Amazing World of Solutes, Solvents, and Solutions",
+      "questions": [
+        {
+          "question": "What is a solute?",
+          "options": ["The substance that gets dissolved", "The substance that dissolves another substance", "A type of gas", "A type of container"],
+          "answer": "The substance that gets dissolved",
+          "explanation": "A solute is the substance that dissolves in a solvent.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "In salt water, what is the solvent?",
+          "options": ["Salt", "Water", "Both equally", "Neither"],
+          "answer": "Water",
+          "explanation": "Water dissolves the salt, so water is the solvent.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is formed when a solute dissolves in a solvent?",
+          "options": ["Element", "Compound", "Solution", "Metal"],
+          "answer": "Solution",
+          "explanation": "A solution is a uniform mixture of a solute and a solvent.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Which of these is generally soluble in water?",
+          "options": ["Sand", "Cooking oil", "Sugar", "Chalk powder"],
+          "answer": "Sugar",
+          "explanation": "Sugar dissolves in water to form a solution.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is a saturated solution?",
+          "options": ["A solution with no solvent", "A solution that cannot dissolve more solute at a given temperature", "A solution containing only water", "A solution that is always hot"],
+          "answer": "A solution that cannot dissolve more solute at a given temperature",
+          "explanation": "A saturated solution contains the maximum amount of dissolved solute at a given temperature.",
+          "difficulty": "Hard"
+        }
+      ]
+    }
+  ]
+}

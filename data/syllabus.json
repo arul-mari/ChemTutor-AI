@@ -1,0 +1,55 @@
+
+{
+  "board": "CBSE",
+  "class": 8,
+  "textbook": "Curiosity",
+  "subject": "Science",
+  "academic_year": "2026-27",
+  "language": "Tamil explanation with English scientific terms",
+  "chemistry_chapters": [
+    {
+      "chapter_number": 7,
+      "title": "Particulate Nature of Matter",
+      "category": "Chemistry",
+      "topics": [
+        "Matter and its particles",
+        "Particles of matter",
+        "States of matter",
+        "Solids, liquids and gases",
+        "Interparticle attraction",
+        "Interparticle spacing",
+        "Effect of heat on particles"
+      ]
+    },
+    {
+      "chapter_number": 8,
+      "title": "Nature of Matter: Elements, Compounds, and Mixtures",
+      "category": "Chemistry",
+      "topics": [
+        "Matter",
+        "Pure substances",
+        "Elements",
+        "Compounds",
+        "Mixtures",
+        "Properties of elements",
+        "Properties of compounds",
+        "Uses of elements, compounds and mixtures"
+      ]
+    },
+    {
+      "chapter_number": 9,
+      "title": "The Amazing World of Solutes, Solvents, and Solutions",
+      "category": "Chemistry",
+      "topics": [
+        "Solute",
+        "Solvent",
+        "Solutions",
+        "Dissolving substances",
+        "Solubility",
+        "Solubility of gases",
+        "Concentration",
+        "Density"
+      ]
+    }
+  ]
+}
